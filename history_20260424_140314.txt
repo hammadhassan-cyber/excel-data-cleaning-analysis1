@@ -1,0 +1,54 @@
+============================================================
+  ACTIVITY HISTORY — Excel Data Cleaning & Analysis Tool
+  Exported on: 2026-04-24  14:14:45
+  Total events: 12
+============================================================
+
+[  1]  2026-04-24  14:06:09
+       Event  : 📂 File Loaded
+       Detail : test_excel.xlsx  (35 rows, 8 cols)
+       --------------------------------------------------
+[  2]  2026-04-24  14:06:29
+       Event  : 📂 File Loaded
+       Detail : test_excel.xlsx  (35 rows, 8 cols)
+       --------------------------------------------------
+[  3]  2026-04-24  14:06:39
+       Event  : 🧹 Remove Duplicates
+       Detail : 4 rows removed
+       --------------------------------------------------
+[  4]  2026-04-24  14:06:47
+       Event  : 📈 Analysis Summary
+       Detail : 31 rows analysed
+       --------------------------------------------------
+[  5]  2026-04-24  14:06:54
+       Event  : 📈 Group By
+       Detail : column = Department
+       --------------------------------------------------
+[  6]  2026-04-24  14:07:12
+       Event  : 🔍 Filter
+       Detail : Department contains 'IT' → 4 rows
+       --------------------------------------------------
+[  7]  2026-04-24  14:07:37
+       Event  : 📄 Report Saved
+       Detail : summary_rep.txt
+       --------------------------------------------------
+[  8]  2026-04-24  14:10:45
+       Event  : 📊 Chart Plotted
+       Detail : Bar — column: Department
+       --------------------------------------------------
+[  9]  2026-04-24  14:12:40
+       Event  : 📊 Chart Plotted
+       Detail : Bar — column: Region
+       --------------------------------------------------
+[ 10]  2026-04-24  14:12:53
+       Event  : 📊 Chart Plotted
+       Detail : Bar — column: Salary
+       --------------------------------------------------
+[ 11]  2026-04-24  14:13:23
+       Event  : 📊 Chart Plotted
+       Detail : Bar — column: Performance
+       --------------------------------------------------
+[ 12]  2026-04-24  14:13:33
+       Event  : 📊 Chart Plotted
+       Detail : Bar — column: Employee
+       --------------------------------------------------

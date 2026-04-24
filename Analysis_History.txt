@@ -1,0 +1,82 @@
+============================================================
+  ACTIVITY HISTORY — Excel Data Cleaning & Analysis Tool
+  Exported on: 2026-04-24  17:22:13
+  Total events: 19
+============================================================
+
+[  1]  2026-04-24  17:18:59
+       Event  : 📂 File Loaded
+       Detail : test_excel.xlsx  (35 rows, 8 cols)
+       --------------------------------------------------
+[  2]  2026-04-24  17:19:11
+       Event  : 🧹 Standardize Columns
+       Detail : 8 columns renamed
+       --------------------------------------------------
+[  3]  2026-04-24  17:19:17
+       Event  : 🧹 Remove Duplicates
+       Detail : 6 rows removed
+       --------------------------------------------------
+[  4]  2026-04-24  17:19:25
+       Event  : 🧹 Fill Missing
+       Detail : strategy = median
+       --------------------------------------------------
+[  5]  2026-04-24  17:19:29
+       Event  : 🧹 Drop Null Rows
+       Detail : 0 rows dropped
+       --------------------------------------------------
+[  6]  2026-04-24  17:19:31
+       Event  : 🧹 Drop Null Cols
+       Detail : 0 cols dropped
+       --------------------------------------------------
+[  7]  2026-04-24  17:19:34
+       Event  : 📈 Analysis Summary
+       Detail : 29 rows analysed
+       --------------------------------------------------
+[  8]  2026-04-24  17:19:41
+       Event  : 📈 Group By
+       Detail : column = department
+       --------------------------------------------------
+[  9]  2026-04-24  17:19:48
+       Event  : 📈 Group By
+       Detail : column = salary
+       --------------------------------------------------
+[ 10]  2026-04-24  17:19:54
+       Event  : 📈 Group By
+       Detail : column = region
+       --------------------------------------------------
+[ 11]  2026-04-24  17:19:59
+       Event  : 📈 Group By
+       Detail : column = performance
+       --------------------------------------------------
+[ 12]  2026-04-24  17:20:05
+       Event  : 📈 Analysis Summary
+       Detail : 29 rows analysed
+       --------------------------------------------------
+[ 13]  2026-04-24  17:20:25
+       Event  : 🔍 Filter
+       Detail : department contains 'IT' → 4 rows
+       --------------------------------------------------
+[ 14]  2026-04-24  17:20:38
+       Event  : 🔍 Filter
+       Detail : performance contains 'A+' → 5 rows
+       --------------------------------------------------
+[ 15]  2026-04-24  17:20:53
+       Event  : 📊 Chart Plotted
+       Detail : Histogram — column: salary
+       --------------------------------------------------
+[ 16]  2026-04-24  17:21:05
+       Event  : 📊 Chart Plotted
+       Detail : Bar — column: sales
+       --------------------------------------------------
+[ 17]  2026-04-24  17:21:16
+       Event  : 📊 Chart Plotted
+       Detail : Horizontal Bar — column: department
+       --------------------------------------------------
+[ 18]  2026-04-24  17:21:27
+       Event  : 📊 Chart Plotted
+       Detail : Pie — column: department
+       --------------------------------------------------
+[ 19]  2026-04-24  17:21:47
+       Event  : 📊 Chart Plotted
+       Detail : Donut — column: department
+       --------------------------------------------------

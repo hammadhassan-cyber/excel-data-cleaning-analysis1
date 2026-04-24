@@ -1,0 +1,31 @@
+=== DATA ANALYSIS REPORT ===
+
+Total Records : 29
+Total Columns : 8
+Columns       : employee, department, salary, sales, region, join_date, performance, notes
+
+── Numeric Summary ──
+             salary         sales
+count     29.000000      29.00000
+mean   61534.482759   87241.37931
+std    10697.906199   66912.33880
+min    48000.000000       0.00000
+25%    55000.000000   15000.00000
+50%    58500.000000   92000.00000
+75%    65000.000000  134000.00000
+max    95000.000000  210000.00000
+
+Duplicate rows: 0
+
+=== FIRST 10 ROWS ===
+        employee department   salary     sales region            join_date performance           notes
+0     John Smith      Sales  55000.0  125000.0  North  2020-01-15 00:00:00           A         Unknown
+1       jane doe      Sales  58000.0  142000.0  South  2019-06-20 00:00:00          A+         Unknown
+2     BOB WILSON  Marketing  52000.0   89000.0   East  2021-03-10 00:00:00           B  Needs training
+3    Alice Brown      Sales  65000.0  198000.0  North  2018-11-05 00:00:00          A+      Top seller
+4        Unknown         IT  72000.0       0.0   West  2019-09-12 00:00:00           A         Unknown
+5  Charlie Davis         HR  48000.0       0.0  South  2020-07-22 00:00:00          B+         Unknown
+6   Diana Miller      Sales  57000.0  156000.0   East  2020-12-01 00:00:00           A         Unknown
+7      eVe AdAmS         IT  75000.0    5000.0  North  2017-04-18 00:00:00           A      Senior dev
+8   Frank Thomas  Marketing  54000.0   95000.0   west  2021-08-14 00:00:00           B         Unknown
+9      Grace Lee      Sales  68000.0  210000.0   West  2019-02-28 00:00:00          A+         Unknown
